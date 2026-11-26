@@ -7,12 +7,14 @@ Netflix Shows Dashboard
 An interactive Tableau dashboard designed to analyze Netflix shows and movies. The dashboard helps users explore content distribution, genre popularity, ratings, release trends, and country-wise availability through visual analytics.
 
 *Objectives*
+
 Analyze Netflix content library.
 Visualize trends across years and countries.
 Explore genre and rating distributions.
 Gain insights through interactive dashboards.
 
 *Tools Used*
+
 Tableau Public
 Data Visualization
 Data Analysis
